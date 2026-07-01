@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FRAN's PORTFOLIO</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&family=Montserrat:wght@100..900&family=Playfair+Display+SC:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <script src="https://kit.fontawesome.com/0ed840a746.js" crossorigin="anonymous"></script>
+  </style>
+</head>
+<body>
+
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="#home" class="home-logo">FRAN</a>
+    </div>
+    <div class="tab-container">
+      <a class="tab_label nav-link" href="#portfolio">PORTFOLIO</a>
+      <a class="tab_label nav-link" href="#about">ABOUT</a>
+      <a class="tab_label nav-link" href="#contact">CONTACT</a>
+      <div class="indicator"></div>
+    </div>
+  </nav>
+
+
+  <div id="home" class="section home"></div>
+
+  <div class="button-container">
+    <a href="#about" class="about-button">About Me</a>
+  </div>
+
+
+  <section class="hero">
+    <img src="Background.png" alt="Background Art" class="madgirl-image" />
+  </section>
+
+
+  <section id="portfolio" class="portfolio">
+    <div class="portfolio-section">
+      <div class="portfolio-sidebar">
+        <div class="sidebar-image"></div>
+        <ul class="category-list">
+          <li data-category="graphics">
+            <input type="radio" id="cat-graphics" name="portfolio-category" checked>
+            <label for="cat-graphics">
+              <span><i class="fa-solid fa-star"></i></span>GRAPHICS
+            </label>
+          </li>
+                <li data-category="illustrations">
+            <input type="radio" id="cat-illustrations" name="portfolio-category">
+            <label for="cat-illustrations">
+              <span><i class="fa-solid fa-star"></i></span>ILLUSTRATIONS
+            </label>
+          </li>    
+          <li data-category="portraits">
+            <input type="radio" id="cat-portraits" name="portfolio-category">
+            <label for="cat-portraits">
+              <span><i class="fa-solid fa-star"></i></span>PORTRAITS
+            </label>
+          </li>
+          <li data-category="mockups">
+            <input type="radio" id="cat-mockups" name="portfolio-category">
+            <label for="cat-mockups">
+              <span><i class="fa-solid fa-star"></i></span>MOCKUPS
+            </label>
+          </li>   
+          <li data-category="murals">
+            <input type="radio" id="cat-murals" name="portfolio-category">
+            <label for="cat-murals">
+              <span><i class="fa-solid fa-star"></i></span>MURALS
+            </label>
+          </li>
+        </ul>
+      </div>
+
+      <div class="portfolio-carousel-wrapper">
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper" id="gallery"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+</div>
+
+    </div>
+  </section>
+
+
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <section class="About_Me">
+        <img src="ABOUT ME.svg" alt="aboutmesvg" class="creatoridentification" />
+      </section>
+    </div>
+  </section>
+
+
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3>Contact me</h3>
+        <p>&copy;2026 FranXI. All Rights Reserved | 
+          <a href="mailto:alyxafrancinejamerosecuya@gmail.com">alyxafrancinejamerosecuya@gmail.com</a>
+        </p>
+      </div>
+      <div class="footer-right">
+        <ul class="social-icons">
+          <li><a href="#home"><i class="fa fa-pinterest"></i></a></li>
+          <li><a href="#home"><i class="fa fa-instagram"></i></a></li>
+          <li><a href="#home"><i class="fab fa-discord"></i></a></li>
+          <li><a href="#home"><i class="fa fa-twitter"></i></a></li>
+          <li><a href="#home"><i class="fa fa-youtube-play"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+const imageData = {
+    graphics: [
+        'REIMAGINED.png',
+        'AJKC.png',
+        'MAGAZINE (2).png',
+        '08.png',
+        'PAMPHLET.png',
+        '_Hatsuno Negai Pubmat (1).png',
+        'newsletter.png',
+        '10.png',
+        'English Language.png',
+        '2.png',
+        'outgoing officers 1.jpg',
+        '_Hatsuno Negai Pubmat.png',
+        'Foxholes to Skyscrapers.png',
+    ],
+
+    illustrations: [
+        'LEGENDS.png',
+        'ARTCO STUFF.jpg',
+        'coffee_painting.jpg',
+        'scene.jpg',
+        'gusto nako malaya .jpg',
+        'LIKHA SKATE.jpg',
+        'Debunking_Jihad.png',
+        'CHURCH.png',
+        'THE TARGET MARKET.png',
+        'Foxholes to Skyscrapers.png',
+        'wetch.png',
+    ],
+
+    portraits: [
+        'Czarina.jpg',
+        'Lola.jpg',
+        'zian.JPG',
+        'leaf.jpg',
+        'bayonetta.jpg',
+        'falls.jpg',
+        'orchid.jpg',
+    ],
+
+    mockups: [
+        'HOME.png',
+        'GMO FOOD REPUBLIC 1.png',
+        'GMO FOOD REPUBLIC 2.png',
+        'GMO FOOD REPUBLIC 3.png',
+        'LIKHA Tshirt Mock Up.png'
+    ],
+
+    murals: [
+        'addu_mural.jpg',
+        'addu mural.jpg'
+    ]
+};
+
+const gallery = document.getElementById("gallery");
+
+let swiper;
+
+function showGallery(category){
+
+    gallery.innerHTML = "";
+
+    imageData[category].forEach(src=>{
+
+        gallery.innerHTML += `
+            <div class="swiper-slide">
+                <img src="${src}" alt="">
+            </div>
+        `;
+
+    });
+
+    requestAnimationFrame(() => {
+
+    if (swiper) {
+        swiper.destroy(true, true);
+    }
+
+    swiper = new Swiper(".mySwiper", {
+        loop: true,
+        slidesPerView: 3,
+        spaceBetween: 10,
+
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev"
+        },
+
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true
+        },
+
+        autoplay: {
+            delay: 2500,
+            disableOnInteraction: false
+        }
+    });
+
+});
+
+}
+
+document.querySelectorAll(".category-list li").forEach(li=>{
+
+    li.onclick=()=>{
+
+        showGallery(li.dataset.category);
+
+    };
+
+});
+
+showGallery("graphics");
+  </script>
+</body>
+</html>
